@@ -1,0 +1,21 @@
+
+{
+  "name": "SIG-BILLAR Enterprise Pro",
+  "short_name": "SIG-BILLAR",
+  "description": "Sistema de gestión integral para billares. Ejecución Standalone de Grado Industrial con persistencia en SQL Server.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3233/3233516.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#2563EB",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

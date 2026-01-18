@@ -1,0 +1,38 @@
+
+{
+  "name": "sig-billar-pro-enterprise",
+  "version": "1.1.1",
+  "description": "SIG-BILLAR | Sistema de Gestión Industrial con SQL Server",
+  "main": "main.js",
+  "scripts": {
+    "install-deps": "npm install",
+    "start": "node server.js",
+    "desktop": "electron .",
+    "build:exe": "electron-builder build --win"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mssql": "^10.0.1",
+    "path": "^0.12.7",
+    "sucrase": "^3.35.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.sigbillar.app",
+    "productName": "SIG-BILLAR-Enterprise",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "https://cdn-icons-png.flaticon.com/512/3233/3233516.png"
+    }
+  }
+}
